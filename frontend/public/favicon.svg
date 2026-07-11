@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="aura-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  <!-- Main pinnacle peak -->
+  <polygon points="50,15 90,85 10,85" fill="url(#aura-grad)" />
+  <!-- Shading layer for depth -->
+  <polygon points="50,15 50,85 90,85" fill="rgba(0,0,0,0.15)" />
+  <!-- Inner peak lines -->
+  <polygon points="50,32 75,80 50,80" fill="#0b0f19" opacity="0.75" />
+</svg>
